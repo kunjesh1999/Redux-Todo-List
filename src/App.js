@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { useSelector, useDispatch } from "react-redux";
+import { FaEdit, FaTrash } from "react-icons/fa";
 import { addTodo, deleteTodo, clearAllTodo, editTodo } from "./Components/action/index";
 import {
   Container,
@@ -98,14 +99,14 @@ function App() {
                           setEditingValue(elem.data);
                         }}
                       >
-                        Edit
+                        <FaEdit />
                       </Button>
                       <Button
                         color="danger"
                         size="sm"
                         onClick={() => dispatch(deleteTodo(elem.id))}
                       >
-                        Delete
+                         <FaTrash />
                       </Button>
                     </div>
                   </>
